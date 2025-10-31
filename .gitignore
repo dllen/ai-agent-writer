@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Python cache/build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+
+# Environment files (secrets)
+.env
+.env.*
+ai-agent-writer/.env
+wx-sites/scripts/.env
+wx-sites/config.yml
+
+# Logs
+logs/
+*.log
+
+# Tests / Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Playwright artifacts (if any)
+playwright-report/
+
+# Outputs
+ai-agent-writer/output/
+wx-sites/output/
+
+# Local configs (keep example templates under version control)
+ai-agent-writer/config.yml
+ai-agent-writer/wechat_uploader.yml

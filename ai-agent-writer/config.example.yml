@@ -1,0 +1,29 @@
+targets:
+  - username: "jack"
+    author: "叔本华"
+    book: "人生的智慧"
+  - username: "naval"
+    author: "尼采"
+    book: "查拉图斯特拉如是说"
+
+# 也支持单目标写法（保留向后兼容）
+# target_username: "jack"
+# author: "叔本华"
+# book: "人生的智慧"
+
+output_dir: "output"
+use_own_browser: true
+
+models:
+  - name: "deepseek-chat"
+    api_key: "${DEEPSEEK_API_KEY}"
+    base_url: "https://api.deepseek.com"
+  - name: "qwen-max"
+    api_key: "${DASHSCOPE_API_KEY}"
+    base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+scheduler:
+  enabled: true
+  type: "cron"
+  cron: "0 */2 * * *"
+  interval_minutes: 120

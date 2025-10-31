@@ -1,0 +1,12 @@
+use_own_browser: true
+mp_base_url: "https://mp.weixin.qq.com"
+content_format: "markdown"   # markdown 或 html
+
+# 多图文支持：列表内每项为一篇文章
+articles:
+  - title: "叔本华《人生的智慧》：哲思语录精选"
+    cover_path: "samples/cover1.jpg"
+    content_path: "samples/article1.md"
+  - title: "尼采《查拉图斯特拉如是说》：思想的锋刃"
+    cover_path: "samples/cover2.jpg"
+    content_path: "samples/article2.html"
